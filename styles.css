@@ -675,7 +675,7 @@ img, svg { display: block; max-width: 100%; }
     size: A4;
     margin: 12mm 13mm 14mm;
     @bottom-left {
-      content: "Suhejb Musliu — Full-Stack Software Engineer";
+      content: "Suhejb Musliu — Forward Deployed & Full-Stack Engineer";
       font: 600 7.5px "Manrope", sans-serif;
       color: #9a9e94;
     }
@@ -691,7 +691,8 @@ img, svg { display: block; max-width: 100%; }
 
   .nav-wrap, .progress-bar, .tech-marquee-section, .footer,
   .proj-shot, .proj-thumb, .proj-meta .chips,
-  #zendo .feature-list, #zendo .proj-stack, .print-hide { display: none !important; }
+  #zendo .feature-list, #zendo .proj-stack,
+  #sellora .feature-list, #sellora .cv-sub, .print-hide { display: none !important; }
 
   .page { max-width: none; border: none; }
   .reveal { opacity: 1 !important; transform: none !important; }

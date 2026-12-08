@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Suhejb Musliu — Full-Stack Software Engineer</title>
-  <meta name="description" content="Suhejb Musliu — full-stack developer working with Next.js, React, TypeScript, Node.js and PostgreSQL. Freelance since 2022 and the developer of Zendo.mk, a multi-vendor marketplace in North Macedonia." />
+  <title>Suhejb Musliu — Forward Deployed &amp; Full-Stack Engineer</title>
+  <meta name="description" content="Suhejb Musliu — forward deployed and full-stack engineer working with Next.js, React, TypeScript, Node.js and PostgreSQL. Founder of Sellora, builder of Zendo.mk, freelance since 2022." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23111311'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='%23baf7c4' text-anchor='middle'>S</text></svg>" />
 </head>
 <body>
@@ -20,6 +20,7 @@
       <a href="#top" class="nav-logo" aria-label="Top"><span class="nav-monogram">SM</span></a>
       <div class="nav-links">
         <a href="#experience">Experience</a>
+        <a href="#sellora">Sellora</a>
         <a href="#zendo">Zendo</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
@@ -38,7 +39,7 @@
     <section class="cv-header">
       <img class="cv-photo reveal" src="assets/profile.jpg" alt="Suhejb Musliu" />
       <h1 class="reveal">Suhejb Musliu</h1>
-      <p class="cv-role reveal">Full-Stack Software Engineer</p>
+      <p class="cv-role reveal">Forward Deployed Engineer · Full-Stack</p>
       <ul class="cv-contact reveal">
         <li>
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
@@ -75,13 +76,16 @@
       <h2 class="cv-label">Profile</h2>
       <div class="cv-body reveal">
         <p>
-          Full-stack developer with 4 years of hands-on experience: freelance client projects since 2022 and,
-          since December 2025, the development of <strong>Zendo.mk</strong> — a multi-vendor marketplace now
-          live in North Macedonia, where I am the only developer in a four-person team. I work mainly with
-          Next.js, React, TypeScript, Node.js and PostgreSQL, and I learn fast: much of what Zendo needed, I
-          researched and learned while building it. Computer Engineering graduate from International Balkan
-          University, currently completing a Master&rsquo;s in Computer Engineering. Looking for a full-stack
-          or front-end role in a product team where I can keep growing alongside experienced engineers.
+          Forward deployed and full-stack engineer with 4 years of hands-on experience. I founded
+          <strong>Sellora</strong>, a complete e-commerce system that is deployed and customised separately for
+          each client business &mdash; its own database, auth, domain and branding, adapted to how that business works.
+          Before that I built <strong>Zendo.mk</strong>, a multi-vendor marketplace live in North Macedonia,
+          as the only developer in a four-person team, and I have delivered freelance client projects since
+          2022. I work mainly with Next.js, React, TypeScript, Node.js and PostgreSQL, and I learn fast: much
+          of what these products needed, I researched and learned while building them. Computer Engineering
+          graduate from International Balkan University, currently completing a Master&rsquo;s. Looking for a
+          forward deployed or full-stack role where I work close to customers and keep growing alongside
+          experienced engineers.
         </p>
       </div>
     </section>
@@ -92,8 +96,23 @@
       <div class="cv-body">
         <article class="cv-entry reveal">
           <div class="cv-entry-head">
+            <h3>Founder &amp; Forward Deployed Engineer</h3>
+            <span class="cv-date">Oct 2026 — Present</span>
+          </div>
+          <p class="cv-org">Sellora · E-commerce systems for businesses · <a href="https://sellorashop.com" target="_blank" rel="noopener">sellorashop.com</a></p>
+          <ul class="cv-bullets">
+            <li>Founded Sellora: a complete e-commerce system (storefront, orders, products, stock, promotions, sales reports) sold to businesses as one dedicated copy per client.</li>
+            <li>Designed the per-client deployment model &mdash; each store gets its own Supabase database, Clerk auth, Vercel hosting, Resend email, domain and branding &mdash; and deployed the demo stores this way.</li>
+            <li>Turned the Zendo codebase into a reusable product: removed client-specific code, added industry presets and demo stores, and wrote setup checklists and architecture docs.</li>
+            <li>Designed extension points for per-client work, such as a courier adapter that each client connects to its own courier&rsquo;s API.</li>
+            <li>Built the marketing website with store design previews and a demo-booking form with automatic confirmation emails.</li>
+          </ul>
+        </article>
+
+        <article class="cv-entry reveal">
+          <div class="cv-entry-head">
             <h3>Full-Stack Developer</h3>
-            <span class="cv-date">Dec 2025 — Present</span>
+            <span class="cv-date">Dec 2025 — Nov 2026</span>
           </div>
           <p class="cv-org">Zendo.mk · E-commerce startup, 4-person team · <a href="https://zendo.mk" target="_blank" rel="noopener">zendo.mk</a></p>
           <ul class="cv-bullets">
@@ -102,7 +121,7 @@
             <li>Built role-based admin and seller dashboards for products, orders, companies and reports.</li>
             <li>Implemented login, protected routes and role-based access with Clerk, Supabase and application-level permissions.</li>
             <li>Designed the PostgreSQL database with Prisma ORM for users, companies, products, orders, commissions, payouts and permissions.</li>
-            <li>Built the commission, supplier-balance, unpaid-order and payout-history logic; deploy and maintain the app on Vercel and Supabase with Git/GitHub.</li>
+            <li>Built the commission, supplier-balance, unpaid-order and payout-history logic; deployed and maintained the app on Vercel and Supabase with Git/GitHub until handing it over.</li>
           </ul>
         </article>
 
@@ -121,9 +140,53 @@
       </div>
     </section>
 
+    <!-- ======================= SELLORA PROJECT ======================= -->
+    <section class="cv-row" id="sellora">
+      <h2 class="cv-label">Current work</h2>
+      <div class="cv-body">
+        <div class="proj-head reveal">
+          <h3>Sellora — E-Commerce Systems for Businesses</h3>
+          <a class="project-link" href="https://sellorashop.com" target="_blank" rel="noopener">sellorashop.com
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+        <p class="cv-org reveal">Founder &amp; Forward Deployed Engineer · October 2026 — Present</p>
+
+        <div class="proj-shot reveal">
+          <img src="assets/sellora.png" alt="Sellora admin dashboard on a laptop" loading="lazy" />
+        </div>
+
+        <p class="cv-text reveal">
+          Sellora gives a business its own complete online shop: a storefront it designs itself and a simple
+          admin for orders, products, stock, promotions and sales reports. Instead of one shared platform,
+          every client gets a dedicated copy &mdash; its own database, auth, hosting, domain and branding
+          &mdash; deployed and then adapted to how that business actually works. I started Sellora from
+          the Zendo codebase and turned it into a reusable product: client-specific code removed, industry
+          presets and demo stores added, and a documented setup checklist for every new client.
+        </p>
+
+        <h4 class="cv-sub">What the forward deployed work looks like</h4>
+        <ul class="feature-list reveal">
+          <li><b>Per-client deployment</b> &mdash; separate Supabase, Clerk, Vercel and Resend setup, environment config, migrations and seed data for each store.</li>
+          <li><b>Onboarding</b> &mdash; brand config and logos, product import, shipping rules, and an end-to-end test order before go-live.</li>
+          <li><b>Custom extensions</b> &mdash; a courier adapter pattern so a client&rsquo;s own courier API can be connected without changing the core.</li>
+          <li><b>Admin for shop owners</b> &mdash; dashboard with week-over-week sales, orders and returns, customers, suppliers and restock lists, Excel price and stock updates, coupons and campaigns.</li>
+          <li><b>Reliability &amp; safety</b> &mdash; rate limiting, input validation, scheduled jobs that catch stuck orders, and a guard that refuses to start against the wrong client&rsquo;s database.</li>
+          <li><b>Sales side</b> &mdash; marketing website with store design previews and a demo-booking form with confirmation emails.</li>
+        </ul>
+
+        <div class="proj-stack">
+          <span class="stack-label">Tech stack</span>
+          <div class="chips">
+            <span class="chip">Next.js 16</span><span class="chip">React 19</span><span class="chip">TypeScript</span><span class="chip">PostgreSQL</span><span class="chip">Prisma 7</span><span class="chip">Supabase</span><span class="chip">Clerk</span><span class="chip">Resend</span><span class="chip">Upstash Redis</span><span class="chip">next-intl</span><span class="chip">Tailwind CSS</span><span class="chip">Vercel</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ======================= ZENDO PROJECT ======================= -->
     <section class="cv-row" id="zendo">
-      <h2 class="cv-label">Main project</h2>
+      <h2 class="cv-label">Built before</h2>
       <div class="cv-body">
         <div class="proj-head reveal">
           <h3>Zendo.mk — Multi-Vendor E-Commerce Platform</h3>
@@ -131,7 +194,7 @@
             <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </a>
         </div>
-        <p class="cv-org reveal">Only developer in a 4-person team · December 2025 — Present</p>
+        <p class="cv-org reveal">Built as the only developer in a 4-person team · December 2025 — November 2026 · No longer with Zendo</p>
 
         <div class="proj-shot reveal" data-shot>
           <img src="assets/zendo.png" alt="Zendo.mk — screenshot" loading="lazy"
@@ -142,9 +205,10 @@
           Zendo.mk is a live multi-vendor marketplace for North Macedonia. Independent, verified sellers —
           from home-appliance distributors to security-camera suppliers — sell next to Zendo&rsquo;s own product
           line, and customers buy from all of them in one checkout with delivery to every city in the country.
-          The idea is mine, and as the only developer in a four-person team I built the whole platform —
+          The idea was mine, and as the only developer in a four-person team I built the whole platform —
           database schema, backend logic, customer storefront, seller and admin dashboards, and deployment —
-          researching and learning each new tool as the project needed it.
+          researching and learning each new tool as the project needed it. I have since left the Zendo team;
+          the platform I built is still live.
         </p>
 
         <h4 class="cv-sub">Live on the platform</h4>
@@ -241,7 +305,8 @@
           <div><dt>Backend &amp; databases</dt><dd>Node.js, Express, REST APIs, PostgreSQL, Prisma ORM, Supabase</dd></div>
           <div><dt>Auth &amp; security</dt><dd>Clerk, JWT authentication, role-based access control (RBAC), protected routes</dd></div>
           <div><dt>Tools &amp; platforms</dt><dd>Git, GitHub, Docker, Vercel, Postman, Figma</dd></div>
-          <div><dt>Other</dt><dd>Database design, responsive design, multilingual (i18n) websites, deployment</dd></div>
+          <div><dt>Forward deployed</dt><dd>Per-client deployments, client onboarding, environment and database setup, custom integrations, technical documentation</dd></div>
+          <div><dt>Other</dt><dd>Database design, responsive design, multilingual (i18n) websites, Resend email, rate limiting (Upstash), Zod validation</dd></div>
         </dl>
       </div>
     </section>
